@@ -1,8 +1,8 @@
 # List of created
 
-(COMMENT FROM SNABSHIFERV2:)
-
-("Sorry guys, i can't compile it to dll, but i made the first update. Compiling - is your turn, okay?")
+ATTENTION!
+Sorry guys, i can't compile it to dll, but i made the first update. Compiling - is your turn, okay?
+And also, because I can't compile it, i don't know has it bugs or not.
 
 # Update 1.1
 
